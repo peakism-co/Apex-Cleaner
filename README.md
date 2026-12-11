@@ -168,4 +168,7 @@ The standard fix is to boot into recovery, mount `/data`, and manually delete th
 
 ## License
 
-MIT License — free to use, modify, and distribute. Attribution appreciated but not required.
+MIT — see [LICENSE](LICENSE). Free to use, modify, and distribute; attribution
+appreciated but not required.
+
+Copyright (c) 2026 Peakism.

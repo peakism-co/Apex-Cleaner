@@ -1,4 +1,7 @@
 #!/system/bin/sh
+# SPDX-FileCopyrightText: 2026 Peakism
+# SPDX-License-Identifier: MIT
+
 # post-fs-data.sh
 # Runs very early in boot (before APEX packages are mounted by the system).
 #

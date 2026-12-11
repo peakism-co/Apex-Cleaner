@@ -1,4 +1,7 @@
 #!/system/bin/sh
+# SPDX-FileCopyrightText: 2026 Peakism
+# SPDX-License-Identifier: MIT
+
 # customize.sh — installer script, runs during flash via KernelSU Manager
 
 ui_print ""

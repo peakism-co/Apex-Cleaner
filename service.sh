@@ -1,4 +1,7 @@
 #!/system/bin/sh
+# SPDX-FileCopyrightText: 2026 Peakism
+# SPDX-License-Identifier: MIT
+
 # service.sh
 # Runs after the system has fully booted (late-start service stage).
 #
