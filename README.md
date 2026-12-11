@@ -65,7 +65,7 @@ If the counter reaches **3** (meaning 3 consecutive boots that never completed),
 
 ## Installation
 
-1. Download the latest `.zip` from [Releases](https://github.com/sofikuw/Apex-Cleaner/releases)
+1. Download the latest `.zip` from [Releases](https://github.com/peakism-co/Apex-Cleaner/releases)
 2. Open your root manager (KernelSU Next / Magisk / APatch)
 3. Go to **Modules → Install from storage**
 4. Select the downloaded zip
